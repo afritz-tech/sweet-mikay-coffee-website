@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Cup -->
+  <rect x="14" y="22" width="28" height="20" rx="6" fill="#6f4e37"/>
+  
+  <!-- Handle -->
+  <path d="M42 26h6a6 6 0 0 1 0 12h-6" fill="none" stroke="#6f4e37" stroke-width="3"/>
+  
+  <!-- Coffee top -->
+  <ellipse cx="28" cy="22" rx="14" ry="5" fill="#3e2723"/>
+  
+  <!-- Steam -->
+  <path d="M22 14c2-2 2-4 0-6" stroke="#bbb" stroke-width="2" fill="none"/>
+  <path d="M28 14c2-2 2-4 0-6" stroke="#bbb" stroke-width="2" fill="none"/>
+  <path d="M34 14c2-2 2-4 0-6" stroke="#bbb" stroke-width="2" fill="none"/>
+</svg>
